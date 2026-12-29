@@ -1,6 +1,6 @@
 {
  "cmd": "update",
- "time": "2026-12-28T14:44:38+00:00",
+ "time": "2026-12-29T13:51:53+00:00",
  "ok": [],
  "failed": {
   "AARD": "https://open.mse.mn/securities/326/tab/tradeinfo: <HTTPError 403: 'Forbidden'>",
